@@ -1,5 +1,6 @@
 import React from 'react';
-import { BookOpen, FileText, Layers, Layout, CheckSquare, Square, Github, Sparkles } from 'lucide-react';
+import { BookOpen, FileText, Layers, Layout, CheckSquare, Square, Sparkles } from 'lucide-react';
+import { Github } from './BrandIcons';
 import { AppState, DocMode } from '../types';
 import { DOMAIN_SECTIONS, README_SECTIONS } from '../constants';
 
